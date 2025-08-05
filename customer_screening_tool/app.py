@@ -394,7 +394,7 @@ def download_zip():
         # Files and directories to include in the ZIP
         files_to_include = [
             'app.py',
-            'main.py', 
+            'main.py',
             'standalone_tool.py',
             'README.md',
             'requirements.txt',
